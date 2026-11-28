@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mahbubur Rahman Shadik | Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <nav class="navbar">
+    <div class="logo">Portfolio<span>.</span></div>
+    <ul class="nav-links">
+      <li><a href="#about">About</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <button id="theme-toggle" class="theme-btn">Light Mode</button>
+  </nav>
+
+  <header class="hero">
+    <img src="profile.jpg" alt="Mahbubur Rahman Shadik" class="profile-img">
+    <p class="subtitle">Hello, I'm</p>
+    <h1>Mahbubur Rahman Shadik</h1>
+    <p class="tagline">Software Engineering Student at Daffodil International University</p>
+    <div class="hero-buttons">
+      <a href="#projects" class="btn primary">View Projects</a>
+      <a href="#contact" class="btn secondary">Contact Me</a>
+    </div>
+  </header>
+
+  <section id="about" class="section">
+    <h2>About Me</h2>
+    <p>
+      I am a 2nd-semester B.Sc. in Software Engineering student at Daffodil International University (DIU).
+      I enjoy solving problems with C programming and building clean, interactive web applications.
+    </p>
+  </section>
+
+  <section id="skills" class="section">
+    <h2>Skills</h2>
+    <div class="skills-grid">
+      <div class="skill-card">C Programming</div>
+      <div class="skill-card">Basic HTML</div>
+      <div class="skill-card">Basic CSS</div>
+      <div class="skill-card">VS Code</div>
+    </div>
+  </section>
+
+  <section id="projects" class="section">
+    <h2>Projects</h2>
+    <div class="projects-grid">
+      <div class="project-card">
+        <h3>Student Result Calculator</h3>
+        <p>A web tool that calculates semester grades from quiz, attendance, midterm, and final marks.</p>
+        <span class="tech">HTML • CSS </span>
+      </div>
+      <div class="project-card">
+        <h3>Console Management System</h3>
+        <p>A C-based desktop program using structs and file handling to store and search student records.</p>
+        <span class="tech">C Programming</span>
+      </div>
+      <div class="project-card">
+        <h3>Personal Portfolio</h3>
+        <p>A responsive portfolio website with a dark/light mode toggle and smooth navigation.</p>
+        <span class="tech">HTML • CSS • JS</span>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="section">
+    <h2>Contact Me</h2>
+
+    <div class="contact-info">
+      <p><strong>Email:</strong> <a href="mailto:mrshadik2004@gmail.com">mrshadik2004@gmail.com</a></p>
+      <p><strong>Phone:</strong> <a href="tel:+8801719262793">+880 1719-262793</a></p>
+      <p><strong>Location:</strong> Dhaka, Bangladesh</p>
+      <div class="social-links">
+        <a href="https://github.com/yourusername" target="_blank">GitHub</a>
+        <a href="https://linkedin.com/in/yourusername" target="_blank">LinkedIn</a>
+        <a href="https://facebook.com/yourusername" target="_blank">Facebook</a>
+      </div>
+    </div>
+
+    <form id="contact-form" class="contact-form">
+      <input type="text" id="name" placeholder="Your Name" required>
+      <input type="email" id="email" placeholder="Your Email" required>
+      <textarea id="message" rows="4" placeholder="Your Message" required></textarea>
+      <button type="submit" class="btn primary">Send Message</button>
+      <p id="form-status" class="form-status"></p>
+    </form>
+  </section>
+
+  <footer>
+    <p>&copy; 2026 Mahbubur Rahman Shadik. All rights reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
