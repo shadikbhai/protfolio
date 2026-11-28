@@ -7,30 +7,16 @@ themeBtn.addEventListener("click", () => {
 });
 
 const contactForm = document.getElementById("contact-form");
-const formStatus = document.getElementById("form-status");
 
-contactForm.addEventListener("submit", async (event) => {
+contactForm.addEventListener("submit", (event) => {
   event.preventDefault();
-  formStatus.textContent = "Sending...";
 
-  const formData = new FormData(contactForm);
+  const name = document.getElementById("name").value.trim();
+  const message = document.getElementById("message").value.trim();
 
-  try {
-    const response = await fetch("https://formsubmit.co/ajax/mrshadik2004@gmail.com", {
-      method: "POST",
-      body: formData,
-      headers: {
-        "Accept": "application/json"
-      }
-    });
+  const text = `Hi Shadik, I'm ${name}. ${message}`;
+  const whatsappUrl = `https://wa.me/8801719262793?text=${encodeURIComponent(text)}`;
 
-    if (response.ok) {
-      formStatus.textContent = "Message sent! I will get back to you soon.";
-      contactForm.reset();
-    } else {
-      formStatus.textContent = "Something went wrong. Please try again.";
-    }
-  } catch (error) {
-    formStatus.textContent = "Network error. Please try again later.";
-  }
+  window.open(whatsappUrl, "_blank");
+  contactForm.reset();
 });
